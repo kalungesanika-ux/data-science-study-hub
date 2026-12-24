@@ -74,11 +74,11 @@ function showSubject(index, semester) {
     document.getElementById("materials").innerHTML =
         "<h3>" + subject + "</h3>" +
         "<button onclick=\"showMessage('Notes')\">Notes</button>" +
-        "<button onclick=\"showPYQ(' "+subject + "'," + semester + " )\">PYQs</button>" +
+        "<button onclick=\"showPYQ('"+subject + "'," + semester + " )\">PYQs</button>" +
         "<button onclick=\"showMessage('Practicals')\">Practicals</button>" +
         "<button onclick=\"showMessage('Assignments')\">Assignments</button>";
-   function showPYQ(subject, semester) {
-    let pdfs = {
+function showPYQ(subject, semester)
+    {let pdfs = {
         "Indian Knowledge System": "Indian_Knowledge_System_IKS.pdf",
         "Office Management Tools": "Office_Management_Tools.pdf",
         "Algebra and Calculus": "Mathematics_Algebra_and_Calculus.pdf",
