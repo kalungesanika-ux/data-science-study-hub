@@ -75,12 +75,12 @@ function showSubject(index, semester) {
     document.getElementById("materials").innerHTML =
         "<h3>" + subject + "</h3>" +
         "<button onclick=\"showMessage('Notes')\">Notes</button>" +
-        "<button onclick=\"showMessage('PYQs')\">PYQs</button>" +
+        "<button onclick=\"showPYQ(' "+subject + "'," + semester + " )\">PYQs</button>" +
         "<button onclick=\"showMessage('Practicals')\">Practicals</button>" +
         "<button onclick=\"showMessage('Assignments')\">Assignments</button>";
-    if (currentYear === "FY" && semester == 1){
-        let pdfs={
-            "Indian Knowledge System": "Indian_Knowledge_System_IKS.pdf",
+   function showPYQ(subject, semester) {
+    let pdfs = {
+        "Indian Knowledge System": "Indian_Knowledge_System_IKS.pdf",
         "Office Management Tools": "Office_Management_Tools.pdf",
         "Algebra and Calculus": "Mathematics_Algebra_and_Calculus.pdf",
         "Introduction to DBMS": "Introduction_to_DBMS.pdf",
@@ -89,8 +89,11 @@ function showSubject(index, semester) {
         "Constitution of India": "Constitution_of_India.pdf"
     };
 
-    document.getElementById("materials").innerHTML +=
-        "<br><a href='" + pdfs[subject] + "' target='_blank'>View Question Paper PDF</a>";
+    if (currentYear === "FY" && semester == 1) {
+        window.open(pdfs[subject], "_blank");
+    } else {
+        showMessage("PYQs");
+    }
 }
 }
 
