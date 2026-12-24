@@ -3,8 +3,7 @@ let currentStep = 1;
 
 let subjects = {
     FY: {
-        1: ["Introduction to DBMS", "Introduction to R Programming", "C Programming","Indian Knowledge System","Office Management Tool","Algebra and Calculus","Discreptive Statistics"],
-        2: ["Introduction to Data Science", "Introduction to Python Programming","Operationg System"]
+1: ["Indian Knowledge System", "Office Management Tools", "Algebra and Calculus", "Introduction to DBMS", "Descriptive Statistics", "English", "Constitution of India"],        2: ["Introduction to Data Science", "Introduction to Python Programming","Operationg System"]
     },
 
     SY: {
