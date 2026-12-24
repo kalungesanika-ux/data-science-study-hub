@@ -77,6 +77,7 @@ function showSubject(index, semester) {
         "<button onclick=\"showPYQ('"+subject + "'," + semester + " )\">PYQs</button>" +
         "<button onclick=\"showMessage('Practicals')\">Practicals</button>" +
         "<button onclick=\"showMessage('Assignments')\">Assignments</button>";
+}
 function showPYQ(subject, semester)
     {let pdfs = {
         "Indian Knowledge System": "Indian_Knowledge_System_IKS.pdf",
@@ -94,7 +95,7 @@ function showPYQ(subject, semester)
         showMessage("PYQs");
     }
 }
-}
+
 
 // MATERIAL MESSAGE
 function showMessage(type) {
