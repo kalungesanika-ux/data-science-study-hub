@@ -3,7 +3,7 @@ let currentStep = 1;
 
 let subjects = {
     FY: {
-        1: ["Introduction to DBMS", "Introduction to R Programming", "C Programming"],
+        1: ["Introduction to DBMS", "Introduction to R Programming", "C Programming","Indian Knowledge System","Office Management Tool","Algebra and Calculus","Discreptive Statistics"],
         2: ["Introduction to Data Science", "Introduction to Python Programming","Operationg System"]
     },
 
@@ -78,6 +78,20 @@ function showSubject(index, semester) {
         "<button onclick=\"showMessage('PYQs')\">PYQs</button>" +
         "<button onclick=\"showMessage('Practicals')\">Practicals</button>" +
         "<button onclick=\"showMessage('Assignments')\">Assignments</button>";
+    if (currentYear === "FY" && semester == 1){
+        let pdfs={
+            "Indian Knowledge System": "Indian_Knowledge_System_IKS.pdf",
+        "Office Management Tools": "Office_Management_Tools.pdf",
+        "Algebra and Calculus": "Mathematics_Algebra_and_Calculus.pdf",
+        "Introduction to DBMS": "Introduction_to_DBMS.pdf",
+        "Descriptive Statistics": "Statistics_Descriptive_Statistics.pdf",
+        "English": "English_Communication.pdf",
+        "Constitution of India": "Constitution_of_India.pdf"
+    };
+
+    document.getElementById("materials").innerHTML +=
+        "<br><a href='" + pdfs[subject] + "' target='_blank'>View Question Paper PDF</a>";
+}
 }
 
 // MATERIAL MESSAGE
