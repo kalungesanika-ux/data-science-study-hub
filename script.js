@@ -74,7 +74,7 @@ function showSubject(index, semester) {
     document.getElementById("materials").innerHTML =
         "<h3>" + subject + "</h3>" +
         "<button onclick=\"showMessage('Notes')\">Notes</button>" +
-        "<button onclick=\"showPYQ('"+subject + "'," + semester + " )\">PYQs</button>" +
+        "<button onclick=\"showPYQ('" + subject + "'," + semester + " )\">PYQs</button>" +
         "<button onclick=\"showMessage('Practicals')\">Practicals</button>" +
         "<button onclick=\"showMessage('Assignments')\">Assignments</button>";
 }
@@ -89,7 +89,7 @@ function showPYQ(subject, semester)
         "Constitution of India": "Constitution_of_India.pdf"
     };
 
-    if (currentYear === "FY" && semester == 1) {
+    if (currentYear === "FY" && semester == 1 && pdfs[subject]) {
         window.open(pdfs[subject], "_blank");
     } else {
         showMessage("PYQs");
