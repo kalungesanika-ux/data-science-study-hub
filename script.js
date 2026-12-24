@@ -74,7 +74,7 @@ function showSubject(index, semester) {
     document.getElementById("materials").innerHTML =
         "<h3>" + subject + "</h3>" +
         "<button onclick=\"showMessage('Notes')\">Notes</button>" +
-        "<button onclick=\"alert('pyq clicked');showPYQ('" + subject + "'," + semester + " )\">PYQs</button>" +
+        "<button onclick=\"showPYQ('" + subject + "'," + semester + " )\">PYQs</button>" +
         "<button onclick=\"showMessage('Practicals')\">Practicals</button>" +
         "<button onclick=\"showMessage('Assignments')\">Assignments</button>";
 }
