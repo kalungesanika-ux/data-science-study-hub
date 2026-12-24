@@ -88,7 +88,7 @@ function showPYQ(subject, semester)
         "English": "English_Communication.pdf",
         "Constitution of India": "Constitution_of_India.pdf"
     };
-
+alert("working")
     if (currentYear === "FY" && semester == 1 && pdfs[subject]) {
         window.open("/data-science-study-hub/" + pdfs[subject], "_blank");
     } else {
