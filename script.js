@@ -90,7 +90,7 @@ function showPYQ(subject, semester)
     };
 
     if (currentYear === "FY" && semester == 1 && pdfs[subject]) {
-        window.open(pdfs[subject], "_blank");
+        window.open("/data-science-study-hub/" + pdfs[subject], "_blank");
     } else {
         showMessage("PYQs");
     }
